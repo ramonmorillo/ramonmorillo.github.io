@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 · Catálogo: Preparador de consulta CMO
+
+- Nueva ficha en «Estratificación y atención farmacéutica CMO» de `/proyectos/`, con enlace a `/preparadorconsulta/`. No cuenta como herramienta de estratificación por patología: parte del nivel ya asignado.
+
 ## 2026-11-13 · Santiago 16-nov: herramientas de la parte ciborg
 
 - Sustituidas cambiosTAR por el Hub de Estratificación CMO y CMO VIH por EvidenceGap Radar; añadida FHarmacuentos como sexta herramienta. Textos y URL tomados de `data/catalogo.json`.

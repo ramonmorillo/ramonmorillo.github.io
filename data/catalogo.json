@@ -166,6 +166,42 @@
       "page": "neumocmo"
     },
     {
+      "id": "preparador-consulta-cmo",
+      "name": "Preparador de consulta CMO",
+      "repo": "preparadorconsulta",
+      "url": "https://ramonmorillo.es/preparadorconsulta/",
+      "category": "estratificacion",
+      "areas": [
+        "Multipatología"
+      ],
+      "tags": [
+        "CMO",
+        "consulta",
+        "entrevista motivacional",
+        "adherencia",
+        "reestratificación"
+      ],
+      "status": "disponible",
+      "access": "publico",
+      "summary": "Acompaña la consulta del paciente externo antes, durante y después, a partir del nivel CMO asignado. No estratifica.",
+      "problem": "Preparar cada consulta exige reunir adherencia, plazos de reestratificación, cambios de tratamiento e intervenciones del nivel CMO del paciente.",
+      "audience": "Farmacéuticos de hospital que atienden pacientes externos.",
+      "features": [
+        "Adherencia (PDC de los últimos 180 días), plazo de reestratificación, alertas y puntos clave antes de la consulta",
+        "Guion de entrevista motivacional según la adaptación CMO de la patología, con indicación de página",
+        "Plan hasta la próxima consulta, texto para la historia clínica y hoja de acuerdos para el paciente",
+        "Búsqueda de medicamentos en CIMA (AEMPS) y pacientes ficticios de ejemplo"
+      ],
+      "ai": "ninguna",
+      "aiNote": "La versión web aplica reglas deterministas en el navegador, sin IA generativa.",
+      "validation": "Sin validación clínica documentada. Material docente (versión 2.1) con algunas reglas pendientes de validación final, como la traducción de las periodicidades a meses y la ventana del PDC.",
+      "authorship": "Autoría: Ramón Morillo Verdugo. Las adaptaciones del modelo CMO son propiedad de la SEFH.",
+      "updated": "2026-11-08",
+      "docs": true,
+      "featured": false,
+      "page": null
+    },
+    {
       "id": "siaf-cmo",
       "name": "SIAF-CMO · Hub CMO-MAPEX",
       "repo": "SIAF-CMO",
