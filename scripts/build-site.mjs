@@ -153,7 +153,7 @@ function stats(cat) {
   const visible = cat.tools;
   const pub = visible.filter((t) => t.access === 'publico' && t.url);
   const areas = new Set(visible.flatMap((t) => t.areas).filter((a) => !['Multipatología', 'Gestión del servicio', 'Metodología de la investigación', 'Ética de la investigación'].includes(a)));
-  const cmo = visible.filter((t) => t.category === 'estratificacion' && t.access === 'publico' && t.url && !['hub-estratificacion-cmo', 'siaf-cmo', 'neumocmo'].includes(t.id));
+  const cmo = visible.filter((t) => t.category === 'estratificacion' && t.access === 'publico' && t.url && !['hub-estratificacion-cmo', 'siaf-cmo', 'neumocmo', 'preparador-consulta-cmo'].includes(t.id));
   const studies = visible.filter((t) => t.category === 'estudios' && t.access === 'restringido');
   return { total: visible.length, pub: pub.length, areas: areas.size, cmo: cmo.length, studies: studies.length };
 }
